@@ -1,0 +1,228 @@
+echo "# Mj-frios" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/javiman2189-code/Mj-frios.git
+ git push -u origin main<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicio Técnico M&Jfrio Soluciones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #0ea5e9 0%, #2563eb 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .snow-particle {
+            position: absolute;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.3;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(100vh); }
+        }
+
+        .logo-glow {
+            filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.5));
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+
+    <!-- Header / Hero Section -->
+    <header class="gradient-bg text-white relative overflow-hidden py-12 px-6">
+        <div id="snow-container"></div>
+
+        <nav class="max-w-6xl mx-auto flex items-center justify-between mb-12 relative z-10">
+            <div class="flex items-center gap-3">
+                <!-- Logotipo SVG Personalizado -->
+                <div class="bg-white p-2 rounded-xl shadow-lg logo-glow">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#2563eb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 2v20M2 12h20M12 2l2 2-2 2-2-2 2-2zM12 22l2-2-2-2-2 2 2 2zM2 12l2 2 2-2-2-2-2 2zM22 12l-2 2-2-2 2-2 2 2zM12 12l4 4M12 12l-4-4M12 12l4-4M12 12l-4 4"/>
+                        <path d="M14.7 6.3a1 1 0 0 0 1 1h.3l.7.7a1 1 0 0 0 1.4 0l.3-.3a1 1 0 0 0 0-1.4l-.7-.7V5.3a1 1 0 0 0-1-1h-.3l-.7-.7a1 1 0 0 0-1.4 0l-.3.3a1 1 0 0 0 0 1.4l.7.7v.3Z" fill="#0ea5e9"/>
+                        <circle cx="12" cy="12" r="3" fill="white" stroke="#2563eb"/>
+                    </svg>
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-xl font-extrabold tracking-tight leading-none uppercase">M&Jfrio</span>
+                    <span class="text-xs font-semibold tracking-widest text-cyan-200">SOLUCIONES</span>
+                </div>
+            </div>
+            <div class="hidden md:block">
+                <span class="text-sm font-bold bg-white/20 px-4 py-2 rounded-full backdrop-blur-sm border border-white/30">
+                    Emergencias: 0412-4459713
+                </span>
+            </div>
+        </nav>
+
+        <div class="max-w-4xl mx-auto text-center relative z-10 mt-10">
+            <div class="inline-block bg-blue-400 bg-opacity-30 rounded-full px-4 py-1 mb-6 border border-blue-200">
+                <span class="text-sm font-semibold tracking-wide uppercase">Servicio Técnico M&Jfrio Soluciones</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight">
+                Su aire necesita <span class="text-cyan-200 underline">mantenimiento</span>
+            </h1>
+            <p class="text-xl md:text-2xl font-light mb-8 text-blue-50">
+                No esperes a que se te dañe. Un aire limpio es un aire duradero.
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contacto" class="bg-white text-blue-600 font-bold py-4 px-8 rounded-xl shadow-lg hover:bg-blue-50 transition duration-300 text-center">
+                    Agendar por WhatsApp
+                </a>
+                <a href="tel:04124459713" class="bg-transparent border-2 border-white text-white font-bold py-4 px-8 rounded-xl hover:bg-white hover:text-blue-600 transition duration-300 text-center">
+                    Llamar: 0412-4459713
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 -mt-10 relative z-20">
+        <!-- Info Cards -->
+        <div class="grid md:grid-cols-3 gap-6 mb-16">
+            <div class="glass-card p-8 rounded-2xl shadow-xl text-center flex flex-col items-center border-b-4 border-blue-500">
+                <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-gray-800 uppercase tracking-tighter">Ahorra Energía</h3>
+                <p class="text-gray-600 italic leading-relaxed">"Un equipo sucio consume hasta un 30% más de electricidad para enfriar lo mismo."</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl shadow-xl text-center flex flex-col items-center border-b-4 border-blue-500">
+                <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-gray-800 uppercase tracking-tighter">Aire Puro</h3>
+                <p class="text-gray-600 italic leading-relaxed">"Eliminamos bacterias, hongos y polvo que afectan la salud respiratoria de tu familia."</p>
+            </div>
+            <div class="glass-card p-8 rounded-2xl shadow-xl text-center flex flex-col items-center border-b-4 border-blue-500">
+                <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-4">
+                    <svg class="w-8 h-8 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <h3 class="text-xl font-bold mb-2 text-gray-800 uppercase tracking-tighter">Mayor Vida Útil</h3>
+                <p class="text-gray-600 italic leading-relaxed">"Evita reparaciones costosas y el reemplazo prematuro de tu compresor."</p>
+            </div>
+        </div>
+
+        <!-- Call to Action Section -->
+        <section id="contacto" class="bg-white rounded-3xl shadow-2xl overflow-hidden mb-20 flex flex-col md:flex-row">
+            <div class="md:w-1/2 p-12 bg-gray-900 text-white flex flex-col justify-center">
+                <h2 class="text-3xl font-bold mb-6 italic text-cyan-400">M&Jfrio SOLUCIONES</h2>
+                <h3 class="text-xl font-semibold mb-4 text-white">¿Cuándo fue la última vez que lo revisaste?</h3>
+                <ul class="space-y-4">
+                    <li class="flex items-center">
+                        <span class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-3 text-xs font-bold text-white">✓</span>
+                        Limpieza profunda de evaporador y condensador.
+                    </li>
+                    <li class="flex items-center">
+                        <span class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-3 text-xs font-bold text-white">✓</span>
+                        Chequeo de niveles de refrigerante (gas).
+                    </li>
+                    <li class="flex items-center">
+                        <span class="w-6 h-6 bg-green-500 rounded-full flex items-center justify-center mr-3 text-xs font-bold text-white">✓</span>
+                        Revisión integral del sistema eléctrico.
+                    </li>
+                </ul>
+                <div class="mt-10 p-6 border border-gray-700 rounded-xl bg-gray-800 flex items-center gap-4">
+                    <div class="bg-green-500 p-3 rounded-full">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.938 3.659 1.435 5.624 1.435h.008c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    </div>
+                    <div>
+                        <p class="text-sm text-gray-400">Atención Directa</p>
+                        <p class="text-lg font-bold">0412-4459713</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 p-12">
+                <h3 class="text-2xl font-bold text-gray-800 mb-2">Agendar Cita Técnica</h3>
+                <p class="text-gray-500 mb-6 text-sm">Respuesta inmediata por WhatsApp</p>
+                <form id="contactForm" class="space-y-4" onsubmit="handleWhatsAppSubmit(event)">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Nombre Completo</label>
+                        <input type="text" id="nombre" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none" placeholder="Ej. Juan Pérez">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Ubicación (Sector)</label>
+                        <input type="text" id="ubicacion" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none" placeholder="¿Dónde se encuentra el equipo?">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Tipo de Equipo</label>
+                        <select id="tipo" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-blue-500 outline-none">
+                            <option>Split / Pared</option>
+                            <option>Ventana</option>
+                            <option>Central / Ducto</option>
+                            <option>Piso Techo</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="w-full bg-green-600 text-white font-bold py-4 rounded-lg shadow-lg hover:bg-green-700 transition duration-300 flex items-center justify-center gap-2 transform hover:scale-[1.02]">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.938 3.659 1.435 5.624 1.435h.008c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        Confirmar por WhatsApp
+                    </button>
+                </form>
+                <p class="mt-4 text-xs text-center text-gray-400 italic">Soporte profesional garantizado por M&Jfrio.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-100 py-10 border-t border-gray-200">
+        <div class="max-w-6xl mx-auto px-6 text-center text-gray-500">
+            <div class="mb-4 flex items-center justify-center gap-2">
+                <span class="text-blue-600 font-extrabold uppercase tracking-widest text-lg">M&Jfrio Soluciones</span>
+            </div>
+            <p class="text-sm">Especialistas en Refrigeración Doméstica e Industrial</p>
+            <p class="mt-2 font-bold text-blue-600 text-base">Contacto Directo: 0412-4459713</p>
+            <p class="mt-6 text-[10px] text-gray-400 uppercase">© 2024 Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Animación de nieve decorativa
+        const container = document.getElementById('snow-container');
+        for (let i = 0; i < 30; i++) {
+            const snow = document.createElement('div');
+            snow.className = 'snow-particle';
+            const size = Math.random() * 5 + 2 + 'px';
+            snow.style.width = size;
+            snow.style.height = size;
+            snow.style.left = Math.random() * 100 + 'vw';
+            snow.style.top = '-' + Math.random() * 20 + 'vh';
+            snow.style.animationDuration = Math.random() * 3 + 2 + 's';
+            snow.style.animationDelay = Math.random() * 5 + 's';
+            container.appendChild(snow);
+        }
+
+        function handleWhatsAppSubmit(e) {
+            e.preventDefault();
+            
+            const nombre = document.getElementById('nombre').value;
+            const ubicacion = document.getElementById('ubicacion').value;
+            const tipo = document.getElementById('tipo').value;
+            const numero = "584124459713"; 
+            
+            const mensaje = `*M&Jfrio SOLUCIONES - Nueva Solicitud*\n\nHola, mi nombre es *${nombre}*. Me encuentro en *${ubicacion}* y necesito mantenimiento para un aire tipo *${tipo}*. No quiero que se me dañe, ¿cuándo podrían revisarlo?`;
+            
+            const whatsappUrl = `https://wa.me/${numero}?text=${encodeURIComponent(mensaje)}`;
+            window.open(whatsappUrl, '_blank');
+        }
+    </script>
+</body>
+</html>
+
